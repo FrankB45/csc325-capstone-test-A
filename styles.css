@@ -98,3 +98,16 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .visit { grid-template-columns: 1fr; }
   .visit > img { height: 210px; min-height: 0; }
 }
+.special { display: grid; grid-template-columns: 1.12fr 1fr; background: #ecdfcd; }
+.special-photo { min-width: 0; position: relative; }
+.special-photo img { position: absolute; inset: 0; }
+.special-copy { padding: clamp(30px, 5vw, 70px); align-self: center; }
+.special-copy .eyebrow { color: var(--rust); }
+.special-copy .display { margin: 12px 0 18px; }
+.special-copy .price { display: block; margin-top: 15px; font-weight: 700; }
+@media (max-width: 700px) {
+  .special { grid-template-columns: 1fr; }
+  .special-photo { min-height: 240px; }
+}
+.menu-item strong { line-height: 1.4; }
+.menu-item .price { line-height: 1.4; }
