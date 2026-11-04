@@ -109,5 +109,4 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .special { grid-template-columns: 1fr; }
   .special-photo { min-height: 240px; }
 }
-.menu-item strong { line-height: 1.4; }
-.menu-item .price { line-height: 1.4; }
+.menu-item strong, .menu-item .price { line-height: 1.4; }
